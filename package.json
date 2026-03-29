@@ -1,0 +1,15 @@
+{
+  "name": "cypress-from-zero",
+  "version": "1.0.0",
+  "description": "E2E tests for the React Country Explorer app — TechFromZero Day 4",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open"
+  },
+  "keywords": [],
+  "author": "Devanshu Biswas",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.13.0"
+  }
+}
